@@ -1,0 +1,21 @@
+.terminal {
+    position: relative;
+}
+
+.terminal-heading {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    height: 20;
+    border: 1px solid rgba(0, 255, 120, 0.2);
+}
+
+.xterm-viewport::-webkit-scrollbar {
+  display: none;
+}
+
+.xterm-viewport {
+  scrollbar-width: none;
+  overflow: hidden !important;
+}

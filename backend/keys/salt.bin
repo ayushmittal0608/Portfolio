@@ -1,0 +1,3 @@
+$salt = New-Object byte[] 16
+[Security.Cryptography.RandomNumberGenerator]::Create().GetBytes($salt)
+[IO.File]::WriteAllBytes("keys\salt.bin", $salt)
